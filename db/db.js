@@ -4,7 +4,7 @@ import mongoose from 'mongoose';
 const connectDB = () => {   
     try{
         // mongodb://localhost:27017/dkart
-        mongoose.connect("mongodb+srv://sujeeth9487:sujeeth@ecom.k3kfpyx.mongodb.net/?retryWrites=true&w=majority&appName=ecom/dkart")
+        mongoose.connect("mongodb+srv://ymgithub19_db_user:OUH6u4MueIvYLOYN@ecommercedb.mwp9mkt.mongodb.net/?appName=ECommerceDB")
         console.log("MongoDB connected successfully");
         
     }
